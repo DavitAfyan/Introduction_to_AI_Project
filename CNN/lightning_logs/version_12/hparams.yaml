@@ -1,0 +1,7 @@
+c1: 32
+c2: 64
+dropout: 0.3
+hidden_dim: 256
+lr: 0.001
+num_classes: 43
+weight_decay: 0.0001
